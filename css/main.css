@@ -1,0 +1,282 @@
+/* ========================
+    Reset y Base General
+=========================== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fbfc;
+  color: #1f1f1f;
+  line-height: 1.6;
+}
+
+/* ========================
+    Paleta de Colores
+=========================== */
+/*
+Primario: Azul eléctrico   #007AFF
+Secundario: Verde menta    #00C896
+Fondo claro: Blanco hielo  #f9fbfc
+Texto oscuro: Gris grafito #1f1f1f
+*/
+
+/* ========================
+   CONTAINER GLOBAL
+=========================== */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ========================
+   NAVBAR (Consolidado)
+=========================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+/* Marca */
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #007AFF;
+  text-decoration: none;
+  letter-spacing: .3px;
+}
+
+/* Botón hamburguesa: oculto en desktop */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: #1f1f1f;        /* visible sobre fondo blanco */
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* Menú DESKTOP: siempre visible, horizontal */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  position: relative;
+  text-decoration: none;
+  color: #1f1f1f;       /* contraste en fondo blanco */
+  font-weight: 500;
+  padding: 8px 4px;
+  transition: color .2s ease;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #007AFF;
+}
+
+/* Subrayado animado en hover/active */
+.nav-menu li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  height: 2px;
+  width: 0;
+  background: #1e90ff;
+  transition: width .25s ease;
+}
+
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
+  width: 100%;
+}
+
+/* ========================
+    HERO SECTION
+=========================== */
+
+.hero {
+  background-color: #f0f6ff;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #007AFF;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 1rem 0 2rem;
+  color: #333;
+}
+
+.btn-primary {
+  background-color: #007AFF;
+  color: #fff;
+  padding: 0.75rem 2rem;
+  border: none;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #005ecc;
+}
+
+/* ========================
+    Beneficios
+=========================== */
+
+.beneficios {
+  padding: 4rem 0;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.beneficios h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #007AFF;
+}
+
+.beneficios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.beneficio {
+  flex: 1 1 250px;
+  background-color: #f9fbfc;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 122, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.beneficio i {
+  font-size: 2rem;
+  color: #00C896;
+  margin-bottom: 1rem;
+}
+
+.beneficio:hover {
+  transform: translateY(-5px);
+}
+
+/* ========================
+    CTA
+=========================== */
+
+.cta {
+  background-color: #007AFF;
+  color: #ffffff;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-secondary {
+  background-color: #00C896;
+  color: #ffffff;
+  padding: 0.75rem 2rem;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+/* ========================
+    FOOTER
+=========================== */
+
+footer {
+  background-color: #20242c;
+  color: #ffffff;
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ========================
+    VISTA MÓVIL
+=========================== */
+
+/* Desktop por defecto */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+}
+
+/* Móvil */
+@media (max-width: 992px) {
+  .menu-toggle { display: inline-block; font-size: 1.6rem; cursor: pointer; }
+
+  .nav-menu {
+    position: absolute;
+    right: 16px;
+    top: 58px;
+    display: none;              /* se abre con .open */
+    flex-direction: column;
+    gap: 12px;
+    background: #ffffff;        /* panel blanco */
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity .2s ease, transform .2s ease, visibility .2s;
+    z-index: 999;
+  }
+
+  .nav-menu.open {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-menu li a { color: #1f1f1f; }
+}
+

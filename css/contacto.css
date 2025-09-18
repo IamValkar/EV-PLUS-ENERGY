@@ -1,0 +1,91 @@
+/* Tarjeta del formulario */
+.contacto-wrap { padding: 3rem 0; }
+.contacto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.contacto-card {
+  background: #fff;
+  border: 1px solid #eef2f7;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 28px rgba(0,0,0,.05);
+}
+
+.contacto-card h2 {
+  margin-bottom: 1rem;
+}
+
+/* Side cards */
+.contacto-side .card {
+  background: #f9fbfd;
+  border: 1px solid #eef2f7;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,.04);
+  margin-bottom: 1rem;
+}
+
+.why-list { list-style: none; padding-left: 0; line-height: 1.9; }
+.badges { display:flex; gap:.5rem; flex-wrap: wrap; }
+.badge {
+  background: #eef5ff;
+  border: 1px solid #dbe7ff;
+  border-radius: .6rem;
+  padding: .35rem .6rem;
+  font-size: .9rem;
+}
+
+/* Campos */
+.field { margin-bottom: 1rem; }
+label { font-weight: 600; display:block; margin-bottom: .35rem; }
+
+.contact-input {
+  width: 100%;
+  border: 1px solid #dfe6ef;
+  border-radius: .6rem;
+  padding: .7rem .9rem;
+  outline: none;
+}
+.contact-input:focus {
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0,122,255,.12);
+}
+
+/* Fila de 2 columnas */
+.row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+}
+
+/* Teléfono */
+.tel-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: .5rem;
+}
+
+/* Checkbox */
+.check { display:flex; gap:.5rem; align-items:flex-start; }
+
+/* Errores */
+.error {
+  display:block;
+  color:#d32f2f;
+  font-size:.85rem;
+  margin-top:.25rem;
+}
+
+/* Botones */
+.cta-row { display:flex; gap:.75rem; flex-wrap:wrap; }
+.cta-row .btn-primary, .cta-row .btn-secondary { min-width: 180px; }
+
+/* Responsive */
+@media (max-width: 520px){
+  .row-2, .tel-row { grid-template-columns: 1fr; }
+  .cta-row .btn-primary, .cta-row .btn-secondary { width: 100%; }
+}

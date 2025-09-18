@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EV PLUS | Software</title>
+
+  <!-- Estilos globales -->
+  <link rel="icon" href="img/logo/logo.png" type="image/png" />
+  <link rel="stylesheet" href="css/main-dark.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Estilos exclusivos de Software -->
+  <link rel="stylesheet" href="css/software.css">
+</head>
+<body class="software-page">
+  <div class="wrap">
+    <!-- HEADER / NAV -->
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="menu-toggle">☰</div>
+          <a href="01-index.html" class="logo">EV PLUS ENERGY</a>
+          <ul class="nav-menu">
+            <li><a href="01-index.html">Inicio</a></li>
+            <li><a href="02-productos.html">Productos</a></li>
+            <li><a href="03-instalacion.html">Instalación</a></li>
+            <li><a href="04-partner.html">Become a Partner</a></li>
+            <li><a href="05-contacto.html">Contacto</a></li>
+            <li><a href="06-software.html">Software</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="hero">
+      <aside class="side">
+        <div class="steps" id="steps"></div>
+        <div class="panel" id="panel">
+          <h3 id="panel-title">Punto 1 — Título 1</h3>
+          <p id="panel-text">Información de cada punto</p>
+        </div>
+        <div class="bottom">
+          <div class="progress"><div class="bar" id="bar"></div></div>
+          <span id="counter" style="min-width:72px; text-align:right; color:var(--muted)">1 / 12</span>
+        </div>
+      </aside>
+
+      <section class="stage" id="stage">
+        <div class="image-box" id="image-box">Imagen de cada punto</div>
+        <svg id="svg" viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="gradNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2af0ff"/>
+              <stop offset="50%" stop-color="#6b8cff"/>
+              <stop offset="100%" stop-color="#0ef2b3"/>
+            </linearGradient>
+          </defs>
+          <path id="cable" class="cable" d="M 150 520 C 350 460, 550 420, 750 480 S 950 560, 1100 500"/>
+          <path class="cable-glow" d="M 150 520 C 350 460, 550 420, 750 480 S 950 560, 1100 500"/>
+        </svg>
+        <div class="marker" id="marker"></div>
+        <div id="hotspots"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Contenedor para el footer -->
+   <footer></footer>
+
+  <!-- Scripts -->
+  <script src="js/software.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

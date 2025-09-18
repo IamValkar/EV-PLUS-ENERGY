@@ -1,0 +1,131 @@
+/* =========================
+   RESPONSIVE DESIGN MOBILE
+   ========================= */
+
+@media screen and (max-width: 992px) {
+    /* Navbar (cuando se haga menú hamburguesa después) */
+    .menu-toggle {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    /* Ocultar menú por defecto */
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    /* Mostrar el menú si está activo(JS agrega .open) */
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu li a {
+        display: block;
+        padding: 0.5rem 0;
+    }
+
+    /* HERO */
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .bnt-primary,
+    .bnt-secondary {
+        width: 100%;
+        display: inline-block;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /* Beneficios en una sola columna */
+    .beneficios-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .beneficio {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .cta h2 {
+        font-size: 1.5rem;
+    }
+
+    footer {
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Texto General */
+    body {
+        font-size: 15px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .bnt-primary,
+    .bnt-secondary {
+        font-size: 1rem;
+        padding: 0.6rem 1.5rem;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    /* Navbar (cuando se haga menú hamburguesa después) */
+    .menu-toggle {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    .nav-menu {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+        padding: 2rem 1rem;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-20px);
+        z-index: 99;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+/* ===== NAV MÓVIL: panel blanco + texto oscuro ===== */
+@media (max-width: 992px){
+  #nav-menu.nav-menu{ background:#ffffff !important; }
+  .navbar .nav-menu a{ color:#1f1f1f !important; }
+  .navbar .nav-menu a:hover{ background:#f1f4f8; color:#007AFF !important; }
+}

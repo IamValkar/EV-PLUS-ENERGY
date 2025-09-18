@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <title>¡Mensaje enviado! | EV PLUS ENERGY</title>
+  <meta name="description" content="Confirmación de envío de tu mensaje a EV PLUS ENERGY. Responderemos en 24–48h.">
+
+  <!-- Recursos -->
+  <link rel="icon" href="img/logo/logo.png" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9fbfd;
+      margin: 0;
+    }
+    .gracias {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 90vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    .gracias h1 {
+      font-size: 2rem;
+      color: #007aff;
+      margin-bottom: 1rem;
+    }
+    .gracias p {
+      font-size: 1.1rem;
+      color: #333;
+      max-width: 500px;
+      margin-bottom: 2rem;
+    }
+    .gracias .btn-primary {
+      background: #007aff;
+      color: #fff;
+      padding: 0.8rem 1.6rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .gracias .btn-primary:hover {
+      background: #005fcc;
+    }
+    .icon-check {
+      font-size: 4rem;
+      color: #28a745;
+      margin-bottom: 1rem;
+    }
+    .redirect-info {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/c770c99a60.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header></header>
+
+  <!-- Contenido -->
+  <main>
+    <section class="gracias">
+      <i class="fas fa-check-circle icon-check"></i>
+      <h1>¡Gracias por contactarnos!</h1>
+      <p>Tu mensaje ha sido enviado correctamente.  
+      Nuestro equipo revisará tu solicitud y te responderá en un plazo de <strong>24 a 48 horas hábiles</strong>.</p>
+      <a href="index.html" class="btn-primary">Volver al inicio</a>
+      <p class="redirect-info">Serás redirigido automáticamente en <span id="countdown">5</span> segundos...</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer></footer>
+
+  <script>
+    let seconds = 5;
+    const countdownEl = document.getElementById('countdown');
+    const interval = setInterval(() => {
+      seconds--;
+      countdownEl.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(interval);
+        window.location.href = "index.html";
+      }
+    }, 1000);
+  </script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
